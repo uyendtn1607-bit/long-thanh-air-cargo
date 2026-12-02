@@ -1,0 +1,5 @@
+flight_id,destination,departure,max_weight_kg,max_volume_m3,cost,excluded_types
+SIM-F101,SIN,2026-12-03 08:30,2200,14,820,none
+SIM-F102,NRT,2026-12-03 11:15,1900,12,1450,Dangerous Goods
+SIM-F103,BKK,2026-12-03 14:00,1500,10,690,none
+SIM-F104,HKG,2026-12-03 18:20,2000,13,770,none

@@ -1,0 +1,13 @@
+shipment_id,origin,destination,cargo_type,weight_kg,volume_m3,ship_date,deadline,priority,status
+SIM-1001,SGN,SIN,General Cargo,640,3.2,2026-12-02,2026-12-04,3,Received
+SIM-1002,SGN,SIN,E-commerce Cargo,420,2.8,2026-12-02,2026-12-03,4,Screening
+SIM-1003,SGN,NRT,Pharmaceutical Cargo,180,1.1,2026-12-02,2026-12-03,5,Documentation
+SIM-1004,SGN,NRT,General Cargo,730,4.2,2026-12-02,2026-12-05,2,Received
+SIM-1005,SGN,BKK,Perishable Cargo,510,5.4,2026-12-02,2026-12-03,4,Stored
+SIM-1006,SGN,BKK,General Cargo,390,2.0,2026-12-02,2026-12-04,2,Received
+SIM-1007,SGN,HKG,Dangerous Goods,275,1.8,2026-12-02,2026-12-04,3,Documentation
+SIM-1008,SGN,HKG,General Cargo,860,4.8,2026-12-02,2026-12-05,2,Received
+SIM-1009,SGN,SIN,Perishable Cargo,310,3.1,2026-12-02,2026-12-03,5,Screening
+SIM-1010,SGN,NRT,E-commerce Cargo,560,3.6,2026-12-02,2026-12-05,3,Received
+SIM-1011,SGN,BKK,Pharmaceutical Cargo,225,1.4,2026-12-02,2026-12-03,5,Stored
+SIM-1012,SGN,HKG,E-commerce Cargo,470,2.9,2026-12-02,2026-12-04,3,Received
